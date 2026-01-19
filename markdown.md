@@ -1,6 +1,7 @@
 # Un título principal
 ## Un subtítulo
 Un párrafo, **con palabras en negrita**, *en cursiva, en código (por ejemplo esto está escrito en código)*.
+
 `System.out.println("Un trozo de código.");`
 1. Una lista ordenada1
 2. Una lista ordenada2
